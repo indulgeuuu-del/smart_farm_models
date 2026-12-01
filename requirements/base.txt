@@ -3,4 +3,4 @@
 numpy==1.26.4
 Pillow==12.3.0
 PyYAML==6.0.2
-opencv-python==4.8.1.78
+opencv-python==5.1.0.95
